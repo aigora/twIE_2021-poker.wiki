@@ -2,7 +2,7 @@
 ***
 Bienvenido a la página Wiki de nuestro PókerToChido.
 
-##INTRODUCCIÓN
+## INTRODUCCIÓN
 
 A principio del segundo cuatrimestre se nos encargó realizar un trabajo con código, usando GitHub para registrar nuestros trabajos y el progreso de estos. 
 Al principio no teníamos muy bien pensado qué hacer, pero a una compañera de nuestro grupo se le ocurrió la idea de hacer un Póker, por lo que como nos parecía una buena idea, decidimos que era un buen reto al que someternos para poder practicar y desarrollar nuestras habilidades de programación.
