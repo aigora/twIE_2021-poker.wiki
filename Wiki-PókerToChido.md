@@ -21,20 +21,20 @@ Nuestro póker, al igual que el Texas Holdem, consta de un crupier, que en este 
 
 Estas son las opciones principales del juego, de las cuales los jugadores han de escoger la que deseen. En el caso de querer ver las instrucciones del juego, has de descargar el archivo de texto "Instrucciones.txt" y en la parte del código de la imagen posterior, introducir la ubicación del archivo que ha sido descargado en su ordenador mediante el separador "\", ya que si usas el símbolo "/" no te leerá el archivo.
 
-![](https://github.com/aigora/twIE_2021-poker/blob/master/Images/Cómo escribir la dirección y dónde.png)
+![](https://github.com/aigora/twIE_2021-poker/blob/master/Images/Cómo_escribir_la_dirección_y_dónde.png)
 
 Esta ubicación la podrás encontrar clicando en las propiedades del archivo una vez descargado mediante el botón derecho del ratón.
 
 ![](https://github.com/aigora/twIE_2021-poker/blob/master/Images/Propiedades%20instrucciones.png)
-![](https://github.com/aigora/twIE_2021-poker/blob/master/Images/Dirección archivo .txt.png)
+![](https://github.com/aigora/twIE_2021-poker/blob/master/Images/Dirección_archivo_.txt.png)
 
 Además de tener la opción inicial de ver las instrucciones, a lo largo que avanza el juego, se imprimen en pantalla unas pequeñas indicaciones que permiten a los jugadores participar de una forma más fluida sin tener que andar buscando las instrucciones iniciales. 
 
-![](https://github.com/aigora/twIE_2021-poker/blob/master/Images/Ejemplo instrucciones de consola.png)
+![](https://github.com/aigora/twIE_2021-poker/blob/master/Images/Ejemplo_instrucciones_de_consola.png)
 
 En el caso de querer participar (opción inicial número 2) se ha de indicar el número de participantes y sus nombres (teniendo un máximo de 30 caracteres por nombre) para que sea más fácil el transcurso del juego.
 
-![](https://github.com/aigora/twIE_2021-poker/blob/master/Images/Ejemplo opción 2 del menú.png)
+![](https://github.com/aigora/twIE_2021-poker/blob/master/Images/Ejemplo_opción_2_del_menú.png)
 
 Tras estos pasos iniciales, se procederá a repartir las cartas a cada jugador. Para evitar miradas indeseadas y que los jugadores puedan ver las manos de los demás, se ha implementado un código que sirve de temporizador para que cada individuo tenga 5 segundos para ver sus cartas y luego desaparezcan.
 
@@ -48,7 +48,7 @@ En el caso de esta primera ronda de apuestas, hay dos ciegas (apuestas) que son 
 
 En el caso de hacer una apuesta, se le indica al jugador su saldo restante tras esta operación para que vaya teniendo constancia de cuanto saldo le queda. También hemos usado una variable llamada “bote_ganador” en la cual se va almacenando el dinero que se realiza por apuesta para que cuando el jugador gane, se le indique el valor exacto de su premio. Eso sí, aunque gane o pierda dinero, no va a influir en la siguiente partida. Todo esto se puede ver en la imagen contigua.
 
-![](https://github.com/aigora/twIE_2021-poker/blob/master/Images/Variable%2C estructura y vector.png)
+![](https://github.com/aigora/twIE_2021-poker/blob/master/Images/Variable_estructura_y_vector.png)
 
 En la segunda ronda de apuestas o Flop, el crupier, que en este caso es el ordenador, sitúa 3 cartas en la pantalla para que cada jugador pueda ver qué combinaciones puede hacer para poder ganar. En el Flop, la apuesta mínima permitida es el precio de la ciega grande, es decir, un valor de $10. Las opciones de esta ronda son: mantener la apuesta o aumentar la apuesta.
 
@@ -61,7 +61,7 @@ Tras las decisiones de todos los jugadores, llega el momento más esperado de to
 
 Uno de los grandes problemas al que nos enfrentamos al principio fue el de incluir los nombres de los jugadores en una parte del código que creaba las manos aleatorias de cartas de cada jugador. A una de nuestras compañeras se le ocurrió la idea de usar vectores para almacenar los nombres en vez de usar variables, ya que habíamos usado muchas variables casi iguales y teníamos que optimizarlas ya que era mucho texto.
 
-![](https://github.com/aigora/twIE_2021-poker/blob/master/Images/Primer problema.png)
+![](https://github.com/aigora/twIE_2021-poker/blob/master/Images/Primer_problema.png)
 
 Como se puede ver en la línea 5, se pide a los usuarios que escriban su nombre para que se puedan almacenar y así usarlos durante el resto del juego. Se nos ocurrió la idea de almacenar nombres porque la asociación de un número con cada jugador era más liosa que el que cada jugador escribiera su nombre o alguna palabra con la que se sienta identificado. Usamos una estructura de tipo usuario llamada “jugador[i].” que tiene también un vector llamado “nombre” para poder guardar los nombres y poder aplicarlos en los distintos lugares del código en los que se necesita hacer referencia a cada jugador. Para la impresión del nombre del jugador, usamos un bucle for en el que, según el número de participantes anteriormente seleccionados, se imprimían los nombres con un postincremento de i (i++). 
 
