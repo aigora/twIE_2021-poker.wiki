@@ -17,7 +17,7 @@ Al principio habíamos establecido que nuestro Póker iba a ser parecido al Pók
 
 Nuestro póker, al igual que el Texas Holdem, consta de un crupier, que en este caso es el propio ordenador, y unos jugadores. Como mínimo, deben de jugar 2 jugadores y un máximo de 6. Cada uno se identifica con un nombre y se le asigna un saldo inicial. En nuestra versión, las apuestas son sin límites, con la única condición de que la apuesta que realices no puede superar al saldo que vas teniendo a lo largo de cada ronda. El funcionamiento del juego es muy simple y está muy guiado, por lo que es casi imposible no saber usarlo. Por ahora, para participar en el juego solo se puede usar un ordenador. 
 
-![](https://github.com/aigora/twIE_2021-poker/blob/master/Images/men%C3%BA.png)
+![](https://github.com/aigora/twIE_2021-poker/blob/master/Images/menú.png)
 
 Estas son las opciones principales del juego, de las cuales los jugadores han de escoger la que deseen. En el caso de querer ver las instrucciones del juego, has de descargar el archivo de texto "Instrucciones.txt" y en la parte del código de la imagen posterior, introducir la ubicación del archivo que ha sido descargado en su ordenador mediante el separador "\", ya que si usas el símbolo "/" no te leerá el archivo.
 
@@ -25,7 +25,8 @@ Estas son las opciones principales del juego, de las cuales los jugadores han de
 
 Esta ubicación la podrás encontrar clicando en las propiedades del archivo una vez descargado mediante el botón derecho del ratón.
 
-![](https://github.com/aigora/twIE_2021-poker/blob/master/Images/Propiedades%20instrucciones.png)
+![](https://github.com/aigora/twIE_2021-poker/blob/master/Images/Propiedades_instrucciones.png)
+
 ![](https://github.com/aigora/twIE_2021-poker/blob/master/Images/Dirección_archivo_.txt.png)
 
 Además de tener la opción inicial de ver las instrucciones, a lo largo que avanza el juego, se imprimen en pantalla unas pequeñas indicaciones que permiten a los jugadores participar de una forma más fluida sin tener que andar buscando las instrucciones iniciales. 
