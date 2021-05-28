@@ -12,7 +12,8 @@ EXPLICACIÓN DE NUESTRA VERSIÓN
 Al principio habíamos establecido que nuestro Póker iba a ser parecido al Póker descubierto, pero después de realizar el menú principal, nos dimos cuenta de que sería mejor realizar un póker que tuviese las bases del Póker Texas Holdem con algunas modificaciones como, por ejemplo, la omisión de la opción de abandonar.
 Nuestro póker, al igual que el Texas Holdem, consta de un crupier, que en este caso es el propio ordenador, y unos jugadores. Como mínimo, deben de jugar 2 jugadores y un máximo de 6. Cada uno se identifica con un nombre y se le asigna un saldo inicial. En nuestra versión, las apuestas son sin límites, con la única condición de que la apuesta que realices no puede superar al saldo que vas teniendo a lo largo de cada ronda. El funcionamiento del juego es muy simple y está muy guiado, por lo que es casi imposible no saber usarlo. Por ahora, para participar en el juego solo se puede usar un ordenador. 
 
-https://github.com/aigora/twIE_2021-poker/blob/master/men%C3%BA.png
+![](https://github.com/aigora/twIE_2021-poker/blob/master/Images/men%C3%BA.png)
+
 
 
 
